@@ -29,8 +29,8 @@ importers:
         specifier: 15.8.0
         version: 15.8.0
       textlint-rule-max-ten:
-        specifier: 5.0.0
-        version: 5.0.0
+        specifier: 5.0.1
+        version: 5.0.1
       textlint-rule-no-mix-dearu-desumasu:
         specifier: 6.0.4
         version: 6.0.4
